@@ -1,0 +1,13 @@
+services:
+  cellar:
+    build: ./app
+    image: cellar:local
+    container_name: cellar
+    environment:
+      - TZ=America/Chicago
+      - CELLAR_DB=/data/cellar.db
+    volumes:
+      - ./data:/data
+    ports:
+      - "4010:4010"
+    restart: unless-stopped

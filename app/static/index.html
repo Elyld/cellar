@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cellar — ferment · cure · age</title>
+<meta name="theme-color" content="#0b0d0c">
+<link rel="stylesheet" href="/static/style.css?v=__V__">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b0d0c'/><path d='M9 11h14l-1.6 13.2a2 2 0 0 1-2 1.8h-6.8a2 2 0 0 1-2-1.8z' fill='none' stroke='%23d99a3d' stroke-width='1.6'/><rect x='7' y='7' width='18' height='4' rx='1' fill='%23d99a3d'/></svg>">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="6.5" y="5.5" width="19" height="4.4" rx="1.2" fill="none" stroke="#d99a3d" stroke-width="1.5"/>
+        <path d="M8.6 10.4h14.8l-1.7 14.1a2.2 2.2 0 0 1-2.2 1.9h-7a2.2 2.2 0 0 1-2.2-1.9z" fill="none" stroke="#7ea386" stroke-width="1.5"/>
+        <path d="M11.4 18.6c1.6-1.5 3.2 1.1 4.8-.2s3.2 1 4.4-.1" fill="none" stroke="#7ea386" stroke-width="1.2" opacity=".8"/>
+      </svg>
+      <div>
+        <h1>Cellar</h1>
+        <div class="sub">ferment · cure · age</div>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+  </header>
+  <div id="view"></div>
+  <footer>
+    <span>Cellar v1.0</span>
+    <span id="footstats"></span>
+    <button class="linky" id="btn-labels">print jar labels</button>
+    <button class="linky" id="btn-export">export json</button>
+    <button class="linky" id="btn-import">import json</button>
+    <span style="margin-left:auto">rate model: Q10 2.5 @ 68°F</span>
+  </footer>
+</div>
+<div id="modals"></div>
+<script src="/static/app.js?v=__V__"></script>
+</body>
+</html>
