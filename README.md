@@ -4,11 +4,7 @@ A self-hosted tracker for things that take time: ferments, cures, cheese, koji, 
 Most trackers tell you how many days it's been. Cellar tells you **how much fermentation has actually
 happened**, because days don't ferment anything — temperature does.
 
-```
-  ┌─ CELLAR ─────────────── ferment · cure · age ─┐
-  │  5 active   1 ready now   Q10 2.5 @ 68°F      │
-  └───────────────────────────────────────────────┘
-```
+![Cellar dashboard](docs/dashboard.png)
 
 ## The one idea
 
